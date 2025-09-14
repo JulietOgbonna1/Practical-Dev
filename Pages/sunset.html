@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel blog</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        body{
+            background-image: url(/Pages/images/sunset\ main.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            color: white;
+            font-size: larger;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        nav{
+            display: flex;
+            margin-left: 70px;
+            gap: 100px;
+        }
+        nav:hover{
+            cursor: pointer;
+        }
+        .travel{
+            padding-right: 200px;
+        }
+        .contact{
+            position: relative;
+
+        }
+        .contact::after{
+            content: "";
+            position: absolute;
+            left: -8px;
+            bottom: -15px;
+            width: 0;
+            height: 4px;
+            background: white;
+        }
+        .contact:hover::after{
+            width: 120%;
+        }
+    
+        p{
+            font-size: smaller;
+        }
+        .main{
+            text-align: center;
+            align-content: center;
+            margin-top: 200px;
+        }
+        li{
+            list-style: none;
+            color: white;
+        }
+        div{
+            margin-top: 40px;
+        }
+        span{
+            font-weight: 700;
+        }
+        .a{
+            text-decoration: none;
+            color: white;
+            border: 2px solid white;
+            padding: 5px 50px;
+            border-radius: 200px;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        footer{
+            display: flex;
+            font-size: 30px;
+            gap: 30px;
+            margin-left: 80px;
+            margin-top: 220px;
+            margin-bottom: 0;
+            position: fixed;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <li class="travel"><a href="">TRAVEL BLOG</a></li>
+        <li><a href="">HOME</a></li>
+        <li><a href="">SERVICES</a></li>
+        <li><a href="">PORTFOLIO</a></li>
+        <li><a href="">BLOG</a></li>
+        <li class="contact"><a href="">CONTACT</a></li>
+    </nav>
+    <div class="main">
+    <h1>Photography|Videography|Webdesign</h1>
+    <p>Subscribe <span>DesignMediaX</span> Youtube Channel to watch more videos, <br>
+    pres the bell icon to get latest updates</p>
+    <div><a href="" class="a">Watch more</a> <a href="" class="a">Subscribe</a></div>
+    </div>
+
+    <footer>
+        <li><i class='bx bxl-facebook'></i></li>
+        <li><i class='bx bxl-twitter'></i></li>
+        <li><i class='bx bxl-instagram' ></i></li>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+     <style>
+    .main{
+        display: flex;
+        margin-top: 150px;
+        margin-left: 300px;
+        box-sizing: border-box;
+        box-shadow: 0 0 90px 30px rgba(0, 0, 0, 0.7);
+        width: 800px;
+        border-radius: 20px;
+    }
+    li{
+        list-style: none;
+    }
+    .icons{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        text-align: center;
+        margin-left: 120px;
+        font-size: x-large;
+    }
+    li{
+        border: 1px solid rgb(5, 5, 63);
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        padding: 6px;
+        align-items: center;
+        display: inline-flex;
+    }
+    .box1{
+        border: 2px solid white;
+        border-top-left-radius: 20px;
+        border-bottom-left-radius: 20px;
+        align-items: center;
+        text-align: center;
+        width: 400px;
+        height: 400px;
+    }
+    h1{
+        margin-top: 70px;
+    }
+    input{
+        margin: 5px;
+        height: 30px;
+        width: 200px;
+        background-color:rgba(128, 128, 128, 0.178);
+    }
+    input:hover{
+        cursor: pointer;
+    }
+    input:focus{
+        border: 3px solid rgb(5, 5, 63);
+        outline: none;
+    }
+    button{
+        background-color: rgb(5, 5, 63);
+        color: white;
+        border: none;
+        width: 100px;
+        padding: 10px;
+        border-radius: 30px;
+    }
+    .box2{
+        background-color: rgb(5, 5, 63);
+        border: 2px solid rgb(5, 5, 63);
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+        align-items: center;
+        text-align: center;
+        width: 400px;
+        height: 400px;
+        color: white;
+    }
+    h2{
+        margin-top: 120px;
+    }
+     .button{
+        background-color: rgb(5, 5, 63);
+        color: white;
+        border: 2px solid white;
+        width: 100px;
+        padding: 10px;
+        border-radius: 30px;
+    }
+     </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box1">
+           <h1>Sign in</h1> 
+           <div class="icons">
+           <li><i class='bx bxl-facebook' ></i></li>
+           <li><i class='bx bxl-google'></i></li>
+           <li><i class='bx bxl-instagram' ></i></li>
+           </div>
+           <form action="mailto: julietng2020@gmail.com" method="post">
+            <input type="text" placeholder="User Email" name="Email"> <br>
+            <input type="text" placeholder="Password" name="Password">
+           </form>
+           <p>Forgot your password?</p>
+           <button>SIGN IN</button>
+        </div>
+        <div class="box2">
+            <h2>Sign Up</h2>
+            <p class="p">Already have an account? Sign up here </p>
+            <button class="button">SIGN UP</button>
+        </div>
+    </div>
+    
+</body>
+</html>
