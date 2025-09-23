@@ -7,7 +7,7 @@
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <style>
         body{
-            background-image: url("/Pages/images/sunset\ main.jpg");
+            background-image: url("../Pages/images/sunset\ main.jpg");
             background-repeat: no-repeat;
             background-size: cover;
             background-position: center;
@@ -20,7 +20,7 @@
         nav{
             display: flex;
             margin-left: 70px;
-            margin-top: 10px;
+            padding-top: 10px;
             gap: 100px;
         }
         nav:hover{
@@ -29,11 +29,11 @@
         .travel{
             padding-right: 200px;
         }
-        .contact{
+        li{
             position: relative;
 
         }
-        .contact::after{
+        li::after{
             content: "";
             position: absolute;
             left: -8px;
@@ -42,7 +42,7 @@
             height: 4px;
             background: white;
         }
-        .contact:hover::after{
+        li:hover::after{
             width: 120%;
         }
     
@@ -52,7 +52,11 @@
         .main{
             text-align: center;
             align-content: center;
-            margin-top: 200px;
+            margin-top: 170px;
+            font-size: 1.5rem;
+        }
+        h1{
+            font-size: 3.5rem;
         }
         li{
             list-style: none;
@@ -68,8 +72,9 @@
             text-decoration: none;
             color: white;
             border: 2px solid white;
-            padding: 5px 50px;
+            padding: 10px 50px;
             border-radius: 200px;
+            margin-right: 1rem;
         }
         a{
             text-decoration: none;
@@ -80,7 +85,7 @@
             font-size: 30px;
             gap: 30px;
             margin-left: 80px;
-            margin-top: 220px;
+            margin-top: 180px;
             margin-bottom: 0;
             position: fixed;
         }
@@ -90,17 +95,17 @@
 <body>
     <nav>
         <li class="travel"><a href="">TRAVEL BLOG</a></li>
-        <li><a href="">HOME</a></li>
-        <li><a href="">SERVICES</a></li>
-        <li><a href="">PORTFOLIO</a></li>
-        <li><a href="">BLOG</a></li>
-        <li class="contact"><a href="">CONTACT</a></li>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">SERVICES</a></li>
+        <li><a href="#">PORTFOLIO</a></li>
+        <li><a href="#">BLOG</a></li>
+        <li class="contact"><a href="#">CONTACT</a></li>
     </nav>
     <div class="main">
     <h1>Photography|Videography|Webdesign</h1>
     <p>Subscribe <span>DesignMediaX</span> Youtube Channel to watch more videos, <br>
     pres the bell icon to get latest updates</p>
-    <div><a href="" class="a">Watch more</a> <a href="" class="a">Subscribe</a></div>
+    <div><a href="#" class="a">Watch more</a> <a href="#" class="a">Subscribe</a></div>
     </div>
 
     <footer>
